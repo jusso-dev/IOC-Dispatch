@@ -19,7 +19,7 @@ const Body = z.object({
     .max(32),
   input: z.string().min(1).max(1_000_000),
   confirmed: z.literal(true, {
-    errorMap: () => ({ message: "submission must be explicitly confirmed" }),
+    error: "submission must be explicitly confirmed",
   }),
 });
 
